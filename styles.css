@@ -153,3 +153,53 @@ section[id] { scroll-margin-top: 84px; }      /* sections stop below the sticky 
 /* ===== Andre's tweaks ===== */
 h3 { font-family: var(--body); font-weight: 700; letter-spacing: 0; } /* card headings in Inter, since Anton is too tight at small sizes */
 .flag-stripe { background: linear-gradient(90deg, #2F6FD6 0 33%, var(--white) 33% 67%, var(--accent) 67% 100%); } /* brighter blue so the stripe shows against the dark header */
+
+/* ===== Andre's own look: a hand-painted Dominican barbershop wall ===== */
+.andres { --azul: #0A3D91; --azul-deep: #072A66; --rojo: #D01C2E; --wall: #FFD23F; --sign: 'Bungee', 'Anton', sans-serif; background: #F5F7FB; } /* flag blue, flag red, painted-wall yellow */
+.andres .site-header, .andres .visit { background-color: var(--azul-deep); } /* deep blue bands */
+.andres .flag-stripe { height: 10px; background: linear-gradient(90deg, var(--azul) 0 46%, #fff 46% 54%, var(--rojo) 54% 100%); } /* blue, white cross and red, after the flag */
+.andres h1, .andres h2, .andres .logo { font-family: var(--sign); font-weight: 400; letter-spacing: 0; } /* chunky sign-painter capitals */
+.andres .hero h1 { font-size: clamp(2.6rem, 6.4vw, 5rem); line-height: 1.02; text-shadow: 4px 4px 0 var(--rojo); } /* white letters with a painted red drop shadow */
+.andres h2 { color: var(--azul); font-size: clamp(1.9rem, 4.2vw, 3rem); text-shadow: 3px 3px 0 var(--wall); } /* blue letters with a yellow shadow */
+.andres .visit h2 { color: #fff; text-shadow: 3px 3px 0 var(--rojo); } /* white on blue with a red shadow */
+.andres .eyebrow { text-transform: none; letter-spacing: 0; font-size: 1rem; color: var(--rojo); } /* plain red label */
+.andres .eyebrow-light { color: var(--wall); } /* yellow on dark */
+.andres .fact-label { text-transform: none; letter-spacing: 0; font-size: 0.9rem; color: var(--rojo); } /* plain labels */
+.andres .logo span { color: var(--wall); } /* yellow line under the name */
+
+/* The price board is painted right on a yellow wall */
+.andres .prices { background-color: var(--wall); color: var(--azul-deep); } /* sunny painted wall */
+.andres .prices h2 { color: var(--azul); text-shadow: 3px 3px 0 #fff; } /* blue heading with a white shadow */
+.andres .prices .eyebrow-light { color: var(--rojo); } /* red label on yellow */
+.andres .price-list li { border-bottom: 3px solid var(--azul); align-items: center; } /* thick painted blue line between prices */
+.andres .price-list .name { font-family: var(--sign); font-weight: 400; font-size: 1.3rem; color: var(--azul-deep); } /* service names in sign capitals */
+.andres .price-list .time { color: #4A4220; } /* dark time text that reads on yellow */
+.andres .price-list .cost { display: grid; place-items: center; width: 74px; height: 74px; border-radius: 50%; background: var(--rojo); color: #fff; font-family: var(--sign); font-size: 1.5rem; box-shadow: 3px 3px 0 var(--azul); transform: rotate(-6deg); } /* each price painted in a red circle */
+.andres .prices .price-note { color: #4A4220; } /* note under the board */
+.andres .cut-img { border-radius: 4px; border: 8px solid #fff; box-shadow: 8px 8px 0 var(--azul); } /* photo with a hard blue painted shadow */
+
+/* Clean panels, red buttons */
+.andres .service-card, .andres .fact, .andres .steps li, .andres .review { border: 0; background: #fff; box-shadow: none; border-radius: 6px; } /* plain panels */
+.andres .service-card { border-top: 6px solid var(--azul); } /* blue top edge */
+.andres .service-card:nth-child(even) { border-top-color: var(--rojo); } /* every other card red */
+.andres .service-card:hover { transform: none; } /* no hover lift */
+.andres .btn-primary { background: var(--rojo); box-shadow: none; } /* red button, white text passes contrast */
+.andres .btn-primary:hover { background: #A81524; } /* darker on hover */
+.andres .site-header .btn-primary { background: var(--wall); color: var(--azul-deep); } /* yellow Book button on the blue header */
+.andres .steps li::before { background: var(--azul); } /* blue number disc */
+.andres .review::before { color: #E0A800; } /* gold stars */
+.andres .link-row { display: flex; flex-wrap: wrap; column-gap: 28px; margin-top: 28px; } /* review links side by side */
+.andres .link-row .text-link { margin-top: 0; color: var(--azul); } /* the row holds the space above */
+.andres .hours-table { background: rgba(255, 255, 255, 0.07); } /* hours card a shade lighter */
+
+/* ===== Phone action bar ===== */
+.action-bar { display: none; } /* hidden on bigger screens */
+@media (max-width: 640px) {
+  .andres .action-bar { display: grid; grid-template-columns: 1.2fr 1fr 1fr; position: fixed; left: 0; right: 0; bottom: 0; z-index: 15; border-top: 4px solid var(--wall); } /* three buttons with a yellow edge */
+  .andres .action-bar a { padding: 16px 6px; text-align: center; font-weight: 700; text-decoration: none; color: #fff; background: var(--azul-deep); } /* blue Call and Directions */
+  .andres .action-bar .action-main { background: var(--rojo); } /* red Book button */
+  .andres { padding-bottom: 60px; } /* room so the bar never covers the footer */
+  .andres .hero .btn-row { display: none; } /* the bottom bar already has these */
+  .andres .price-list .cost { width: 60px; height: 60px; font-size: 1.2rem; } /* smaller price circles on phones */
+}
+.andres .price-list .time { white-space: nowrap; } /* "25 min" never splits across two lines */
