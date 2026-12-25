@@ -108,10 +108,10 @@ handBtn.addEventListener('click', async () => {                      // "Flick w
       const files = await vision.FilesetResolver.forVisionTasks('https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14/wasm'); // its engine
       landmarker = await vision.HandLandmarker.createFromOptions(files, { baseOptions: { modelAssetPath: 'https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task', delegate: 'GPU' }, runningMode: 'VIDEO', numHands: 1 }); // one hand
     }
-    camOn = true; handBtn.setAttribute('aria-pressed', 'true'); handBtn.textContent = 'Camera off'; // it's on
+    camOn = true; handBtn.textContent = 'Turn camera off'; // it's on
     hint.textContent = 'Flick your hand to the right, like you\'re tipping the first tile.'; // new instruction
     track(video);                                                    // start watching
-  } catch (err) { handBtn.textContent = 'Camera unavailable'; }      // no camera, or permission denied
+  } catch (err) { handBtn.textContent = 'Camera unavailable'; hint.textContent = 'No camera here. The mouse, a finger or the buttons all work.'; }      // no camera, or permission denied
 });
 function track(video) {                                              // read the hand every frame
   if (!camOn) return;                                                // stopped
@@ -127,7 +127,7 @@ function track(video) {                                              // read the
 function stopCam() {                                                 // turn the camera off
   camOn = false; const v = document.getElementById('cam');           // stop tracking
   if (v.srcObject) v.srcObject.getTracks().forEach(t => t.stop());   // release the camera
-  v.srcObject = null; handBtn.setAttribute('aria-pressed', 'false'); handBtn.textContent = 'Flick with my hand'; // back to the start
+  v.srcObject = null; handBtn.textContent = 'Flick with my hand'; // back to the start
 }
 
 // ---------- open now, and today's row ----------

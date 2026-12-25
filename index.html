@@ -3,21 +3,29 @@
 <head>
   <meta charset="utf-8">                                                              <!-- text encoding -->
   <meta name="viewport" content="width=device-width, initial-scale=1">                <!-- phone-friendly scaling -->
-  <title>Andre's Dominican Barber Shop, New Windsor NY (concept by Guerz)</title>     <!-- tab title -->
-  <meta name="description" content="Fades, tapers, beards and first haircuts on Windsor Highway, New Windsor. Walk-ins welcome 7 days a week. Haircuts $25, haircut and beard $35. Book on Booksy.">  <!-- search snippet -->
+  <title>Andre's Dominican Barber Shop | New Windsor, NY (concept by Guerz)</title>     <!-- tab title -->
+  <meta name="description" content="Fades, tapers, beards and first haircuts at 145 Windsor Hwy, New Windsor, NY. Walk in 7 days a week. Haircuts $25. Book on Booksy.">  <!-- search snippet -->
   <meta name="robots" content="noindex">                                              <!-- concept only: keep it out of search -->
-  <meta property="og:title" content="Andre's: fresh cut, next">                       <!-- link preview title -->
   <link rel="preconnect" href="https://fonts.googleapis.com">                          <!-- warm up the font host -->
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>                 <!-- and the font files -->
   <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet"> <!-- loud condensed headings, friendly body -->
-  <link rel="stylesheet" href="styles.css?v=20261225a">                                        <!-- all styles live here -->
+  <link rel="stylesheet" href="styles.css?v=20261225c">                                        <!-- all styles live here -->
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"BarberShop","name":"Andre's Dominican Barber Shop","telephone":"+1-845-591-0841","address":{"@type":"PostalAddress","streetAddress":"145 Windsor Hwy","addressLocality":"New Windsor","addressRegion":"NY","postalCode":"12553","addressCountry":"US"},"geo":{"@type":"GeoCoordinates","latitude":41.4799041,"longitude":-74.0399627},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday"],"opens":"10:00","closes":"19:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Friday","Saturday"],"opens":"09:00","closes":"19:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"10:00","closes":"15:30"}],"priceRange":"$15-$35","paymentAccepted":"Cash","aggregateRating":{"@type":"AggregateRating","ratingValue":4.8,"reviewCount":304},"sameAs":["https://www.instagram.com/Andresbarbershopinc/","https://www.facebook.com/andresbarbershopinc/"]}
+  {"@context":"https://schema.org","@type":"BarberShop","name":"Andre's Dominican Barber Shop", "description": "Fades, tapers, beards and first haircuts at 145 Windsor Hwy, New Windsor, NY. Walk in 7 days a week. Haircuts $25. Book on Booksy.", "image": "https://andres.guerz.lol/images/og.jpg", "url": "https://andres.guerz.lol/","telephone":"+1-845-591-0841","address":{"@type":"PostalAddress","streetAddress":"145 Windsor Hwy","addressLocality":"New Windsor","addressRegion":"NY","postalCode":"12553","addressCountry":"US"},"geo":{"@type":"GeoCoordinates","latitude":41.4799041,"longitude":-74.0399627},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday"],"opens":"10:00","closes":"19:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Friday","Saturday"],"opens":"09:00","closes":"19:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"10:00","closes":"15:30"}],"priceRange":"$15-$35","paymentAccepted":"Cash","sameAs":["https://www.instagram.com/Andresbarbershopinc/","https://www.facebook.com/andresbarbershopinc/"]}
   </script>                                                                            <!-- business details for search engines -->
+  <link rel="canonical" href="https://andres.guerz.lol/">                          <!-- the one true address of this page -->
+  <meta property="og:type" content="website">                  <!-- link previews: what this is -->
+  <meta property="og:title" content="Andre's Dominican Barber Shop | New Windsor, NY (concept by Guerz)"> <!-- link previews: headline -->
+  <meta property="og:description" content="Fades, tapers, beards and first haircuts at 145 Windsor Hwy, New Windsor, NY. Walk in 7 days a week. Haircuts $25. Book on Booksy."> <!-- link previews: blurb -->
+  <meta property="og:url" content="https://andres.guerz.lol/">                     <!-- link previews: address -->
+  <meta property="og:locale" content="en_US">                  <!-- link previews: language -->
+  <meta property="og:image" content="https://andres.guerz.lol/images/og.jpg"> <!-- link previews: picture -->
+  <meta property="og:image:alt" content="A row of standing dominoes"> <!-- and its description -->
+  <meta name="twitter:card" content="summary_large_image">     <!-- big picture on X -->
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>                                     <!-- keyboard users jump past the header -->
-  <p class="concept">Concept homepage by <a href="https://guerz.lol/websites.html">Guerz</a>. Not Andre's official site. Prices from their Booksy page; the photos are stand-ins.</p> <!-- honest banner -->
+  <aside aria-label="About this concept"><p class="concept">Concept homepage by <a href="https://guerz.lol/websites.html">Guerz</a>. Not Andre's official site. Prices from their Booksy page; the photos are stand-ins.</p></aside> <!-- honest banner -->
 
   <header class="top">
     <a class="brand" href="#main">Andre's<span>Dominican Barber Shop</span></a>       <!-- name -->
@@ -30,20 +38,20 @@
     <a class="btn btn-red" href="https://booksy.com/en-us/1382084_andre-s-barber-shop_barber-shop_30217_new-windsor">Book on Booksy</a> <!-- their booking page -->
   </header>
 
-  <main id="main">
+  <main id="main" tabindex="-1">
     <!-- HERO: a full set of dominoes, waiting for a push -->
     <section class="hero" aria-labelledby="hero-title">
       <div class="table">                                                              <!-- the domino table -->
         <div class="table-bar">
-          <p class="domino-hint" id="domino-hint">A full set, 28 tiles. Push the first one.</p> <!-- what to do -->
+          <p class="domino-hint" id="domino-hint" role="status">A full set, 28 tiles. Push the first one.</p> <!-- what to do -->
           <button type="button" class="btn btn-chip" id="push">Push it</button>         <!-- for keyboards and screen readers -->
           <button type="button" class="btn btn-chip" id="hand-on">Flick with my hand</button> <!-- camera -->
         </div>
-        <canvas id="dominoes" aria-label="Twenty-eight dominoes standing in a row. Tap one to knock them all down."></canvas> <!-- the tiles -->
+        <canvas role="img" id="dominoes" aria-label="Twenty-eight dominoes standing in a row. Tap one to knock them all down."></canvas> <!-- the tiles -->
         <p class="privacy">The camera stays on your device. Nothing is recorded or uploaded.</p> <!-- privacy promise -->
       </div>
       <div class="hero-copy">
-        <p class="kicker">145 Windsor Highway, New Windsor. Bienvenidos.</p>          <!-- where, and welcome -->
+        <p class="kicker">145 Windsor Highway, New Windsor. <span lang="es">Bienvenidos.</span></p>          <!-- where, and welcome -->
         <h1 id="hero-title">Fresh cut. <span>Next.</span></h1>                         <!-- headline -->
         <p class="lede">Fades, tapers, beards and first haircuts. Walk in any day of the week, or book your chair on Booksy.</p> <!-- the promise -->
         <div class="hero-actions">
@@ -55,7 +63,7 @@
 
     <!-- LA TABLA: prices on domino tiles -->
     <section class="tabla" id="tabla" aria-labelledby="tabla-title">
-      <h2 id="tabla-title">La tabla.</h2>
+      <h2 id="tabla-title" lang="es">La tabla.</h2>
       <p class="tabla-lede">Straight prices from the shop's Booksy page. Cash only, with an ATM inside.</p>
       <ul class="tiles">                                                                <!-- one domino per service -->
         <li><b>$25</b><span>Haircut<small>15 min</small></span></li>
@@ -125,7 +133,7 @@
     <p>Concept by <a href="https://guerz.lol/websites.html">Guerz</a>, December 2026. The dominoes are drawn in code; hand tracking runs on your device.</p>
   </footer>
 
-  <video id="cam" playsinline muted></video>                                          <!-- camera feed, hidden -->
-  <script type="module" src="js/dominoes.js?v=20261225a"></script>                            <!-- the dominoes -->
+  <video id="cam" playsinline muted aria-hidden="true" tabindex="-1"></video>                                          <!-- camera feed, hidden -->
+  <script type="module" src="js/dominoes.js?v=20261225c"></script>                            <!-- the dominoes -->
 </body>
 </html>

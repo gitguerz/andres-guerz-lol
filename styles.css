@@ -93,7 +93,7 @@ h2 { font-size: clamp(56px, 8vw, 120px); }                 /* section headings *
 .abel p { margin: 0 0 8px; font-size: 19px; }              /* the review */
 .barbers-photo { grid-area: photo; margin: 0; }            /* photo + caption */
 .barbers-photo img { width: 100%; height: auto; border-radius: 14px; border: 6px solid var(--bone); } /* framed in tile white */
-.barbers-photo figcaption { margin-top: 8px; font-size: 14px; opacity: .85; } /* honest caption */
+.barbers-photo figcaption { margin-top: 8px; font-size: 14px; } /* honest caption */
 
 /* ---------- tally ---------- */
 .tally { padding: clamp(56px, 8vw, 100px) clamp(16px, 4vw, 48px); background: var(--navy); color: #fff; } /* blue band */
@@ -144,3 +144,8 @@ address a { color: var(--red); text-decoration: none; } /* phone */
   .btn { transition: none; }                               /* no fades */
   .file { transform: none; }                               /* card lies straight */
 }
+
+/* ---------- accessibility ---------- */
+:focus-visible { outline: 3px solid #111 !important; outline-offset: 3px !important; box-shadow: 0 0 0 3px #fff !important; } /* a two-tone ring, visible on light and dark */
+main:focus { outline: none !important; box-shadow: none !important; } /* the skip link lands here without boxing the page */
+html { scroll-padding-top: 6.5rem; }                          /* the sticky header never covers what has focus */
